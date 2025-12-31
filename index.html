@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="app.css">
+  </head>
+  <body>
+
+    <div class="container">
+    <form action="#">
+      <h2>Currency Converter</h2>
+
+      <p>Enter Amount</p>
+
+      <input
+        type="text"
+        class="form-control"
+        aria-label="Username"
+        aria-describedby="addon-wrapping"
+        value="1"
+      />
+
+      <div class="box d-flex justify-content-between align-items-center">
+        <div id="left">
+          <p>From</p>
+          <div id="select-container">
+            <img src="https://flagsapi.com/US/flat/64.png" alt="flag" />
+            <select name="from">
+              <!-- <option value="usd">USD</option> -->
+            </select>
+          </div>
+        </div>
+ 
+          <div class="icon"><img src="https://static.thenounproject.com/png/953225-200.png" alt=""></div>
+
+        <div id="right">
+          <p>To</p>
+          <div id="select-container">
+            <img src="https://flagsapi.com/IN/flat/64.png" alt="flag" />
+            <select name="to">
+              <!-- <option value="usd">USD</option> -->
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="result d-flex flex-column  " >
+        <p class="msg">1 usd = 90 inr</p>
+
+        <button  class="btn btn-outline-primary">Get Exchange Rate</button>
+      </div>
+    </form>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="countyrCode.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

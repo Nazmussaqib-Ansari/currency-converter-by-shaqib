@@ -1,0 +1,66 @@
+const countryList = {
+
+ AUD: "US",
+  BGN: "BG",
+  BRL: "BR",
+  CAD: "CA",
+  CHF: "SH",
+  CNY: "CN",
+  CZK: "CZ",
+  DKK: "DK",
+  EUR: "EU",
+  GBP: "BB",
+  HKD: "HK ",
+  IDR: "ID",
+  ILS: "IL",
+  INR: "IN",
+  JPY: "J",
+  KRW: "KR",
+  MXN: "MX",
+  MYR: "MY",
+  NOK: "NO",
+  NZD: "NZ",
+  PHP: "PH",
+  PLN: "PL",
+  RON: "RO",
+  SEK: "SE",
+  SGD: "SG",
+  THB: "TH",
+  TRY: "TR",
+  USD: "US",
+  ZAR: "ZR"
+
+};
+
+// const countryList{
+//   AUD: "US",
+//   BGN: "BG",
+//   BRL: "BR",
+//   CAD: "CA",
+//   CHF: "SH",
+//   CNY: "CN",
+//   CZK: "CZ",
+//   DKK: "DK",
+//   EUR: "EU",
+//   GBP: "BB",
+//   HKD: "HK ",
+//   IDR: "ID"
+//   ILS: "IL",
+//   INR: "IN",
+//   JPY: "J",
+//   KRW: "KR",
+//   MXN: "MX",
+//   MYR: "MY"
+//   NOK: "NO",
+//   NZD: "NZ",
+//   PHP: "PH",
+//   PLN: "PL",
+//   RON: "RO",
+//   SEK: "SE",
+//   SGD: "SG",
+//   THB: "TH",
+//   TRY: "TR",
+//   USD: "US",
+//   ZAR: "ZR"
+// }
+
